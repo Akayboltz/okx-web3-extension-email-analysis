@@ -1,0 +1,97 @@
+# OKX Web3 Extension Email — Readable Content
+
+## Email Metadata
+
+| Field | Value |
+|---|---|
+| From | OKX Extension <hpayMonitorPlatform@handpay.com.cn> |
+| To | phishing@pot |
+| Subject | родриго-f-p – 4.7/5 Rating: OKX Web3 Extension on Chrome Web Store |
+| Date | Wed, 08 Jul 2026 07:16:23 +0000 |
+| Message-ID | 1783494983.a846f192f19a8fae@handpay.com.cn |
+| Return-Path | hpayMonitorPlatform@handpay.com.cn |
+| Sending IP | 180.168.61.82 |
+| Originating IP | 5.188.28.177 |
+| Content type | multipart/alternative |
+
+## Decoded Subject
+
+```text
+родриго-f-p – 4.7/5 Rating: OKX Web3 Extension on Chrome Web Store
+```
+
+## Email Summary
+
+The email promotes an “OKX Web3 Extension” for Google Chrome.
+
+It claims that the extension provides:
+
+- An integrated Web3 wallet
+- Direct access to decentralized applications
+- A built-in decentralized exchange
+- Multi-network support
+- Advanced security
+- A full English interface
+
+The email encourages the recipient to install the extension from the Chrome Web
+Store and then create or import a wallet.
+
+## Call to Action
+
+The email contains a button labeled:
+
+```text
+Install from Chrome Web Store
+```
+
+The button links to a Chrome Web Store page for an extension with the following
+identifier:
+
+```text
+inophbikolocpigmkhllfkdkiccjpggh
+```
+
+## Extension ID Comparison
+
+| Source | Extension ID |
+|---|---|
+| Link embedded in the email | inophbikolocpigmkhllfkdkiccjpggh |
+| Official OKX Wallet extension ID | mcohilncbfahbmgdjkbpemcciiolgcge |
+
+The extension ID in the email does not match the official OKX Wallet extension ID.
+
+## Claims Made in the Email
+
+- The extension is “Free Available.”
+- It has a “4.7/5 Rating.”
+- It has “10 Million Users Worldwide.”
+- It is “Completely Secure.”
+- It supports more than 50 blockchain networks.
+- It provides access to thousands of decentralized applications.
+- It offers 24/7 technical support.
+
+## Contact Details Claimed in the Email
+
+```text
+Official Website: okx.com
+Support: support@okx.com
+Twitter: @OKX
+Telegram: t.me/OKX
+```
+
+## Initial Observations
+
+- The sender domain, `handpay.com.cn`, does not match OKX.
+- The email was received from `spam1.handpay.com.cn` at IP address `180.168.61.82`.
+- The `X-Originating-IP` header shows `5.188.28.177`.
+- The message entered the claimed corporate mail environment from
+  `sb8b3bcb5.fastvps-server.com`.
+- SPF returned `none`.
+- DKIM returned `fail` because the signing key was not found in DNS.
+- DMARC returned `none`.
+- The DKIM signing domain was listed as `http://dev.roombird.ru/`, which is not a
+  valid email domain.
+- The email contains Base64-encoded plain-text and HTML content.
+- The visible installation link uses an extension ID different from the official
+  OKX Wallet extension ID.
+- The HTML contains JavaScript and Arabic-language comments.
